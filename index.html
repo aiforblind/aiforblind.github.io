@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تسوق بصوتك</title>
+<meta name="description" content="تطبيق أندرويد مجاني يجعل التسوق عبر الإنترنت واضحاً ومنظماً لمستخدمي قارئات الشاشة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --ink: #0f1f2e;
+  --muted: #4a5b6b;
+  --accent: #0b5fa5;
+  --line: #c9d3de;
+  --panel: #0f2a43;
+  --panel-ink: #ffffff;
+  --signal: #ffd23f;
+  --focus: #0b3d91;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0e141b;
+    --surface: #151d26;
+    --ink: #eef3f8;
+    --muted: #a9b7c5;
+    --accent: #8cc4f5;
+    --line: #2b3947;
+    --panel: #071827;
+    --focus: #ffd23f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e141b;
+  --surface: #151d26;
+  --ink: #eef3f8;
+  --muted: #a9b7c5;
+  --accent: #8cc4f5;
+  --line: #2b3947;
+  --panel: #071827;
+  --focus: #ffd23f;
+}
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+*, *::before, *::after { box-sizing: inherit; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", system-ui, Tahoma, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.85;
+}
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:focus-visible, main:focus-visible, h1:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.skip {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -4rem;
+  background: var(--panel);
+  color: var(--panel-ink);
+  padding: 0.6rem 1rem;
+  z-index: 5;
+}
+.skip:focus { top: 0.75rem; }
+.wrap { max-width: 42rem; margin-inline: auto; padding-inline: 1.25rem; }
+header .wrap {
+  display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 0.5rem 1.5rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 700; font-size: 1.2rem; }
+nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+nav a[aria-current="page"] { color: var(--ink); font-weight: 700; text-decoration: none; }
+h1 { font-size: clamp(2.1rem, 7vw, 3.1rem); line-height: 1.3; margin: 2.5rem 0 0.75rem; }
+h2 { font-size: 1.4rem; line-height: 1.5; margin: 2.5rem 0 0.5rem; }
+p, ul, ol { margin: 0.5rem 0; }
+li { margin-block: 0.4rem; }
+.lead { font-size: 1.3rem; color: var(--muted); max-width: 34rem; }
+.status {
+  display: inline-block; margin-top: 0.5rem; padding: 0.35rem 0.9rem;
+  border: 2px solid var(--line); border-radius: 2rem;
+  background: var(--surface); font-size: 1rem;
+}
+figure { margin: 2rem 0 0; }
+.spoken {
+  background: var(--panel); color: var(--panel-ink);
+  border-inline-start: 8px solid var(--signal);
+  padding: 1.25rem 1.5rem; margin: 0;
+  font-size: 1.45rem; font-weight: 600; line-height: 1.8;
+}
+figcaption { color: var(--muted); font-size: 1rem; margin-top: 0.6rem; }
+footer { margin-top: 3.5rem; border-top: 1px solid var(--line); }
+footer .wrap { padding-block: 1.5rem 2rem; color: var(--muted); font-size: 1rem; }
+.mail { direction: ltr; unicode-bidi: embed; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header>
+  <div class="wrap">
+    <span class="brand">تسوق بصوتك</span>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="index.html" aria-current="page">عن التطبيق</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="wrap">
+<section>
+  <h1 id="h-home">تسوق بصوتك</h1>
+  <p class="lead">تطبيق أندرويد مجاني يجعل التسوق عبر الإنترنت واضحاً ومنظماً لمستخدمي قارئات الشاشة.</p>
+  <p class="status">نموذج أولي قيد التطوير، ولم يُنشر بعد في متجر التطبيقات.</p>
+
+  <figure>
+    <blockquote class="spoken">سماعة لاسلكية. السعر 1190 جنيه بدلاً من 1490 جنيه، خصم 20 بالمئة. متوفر.</blockquote>
+    <figcaption>مثال توضيحي ببيانات افتراضية: هكذا يُقرأ كل منتج بلمسة واحدة، وبالترتيب نفسه دائماً: الاسم، ثم السعر، ثم التوفر.</figcaption>
+  </figure>
+
+  <h2>المشكلة</h2>
+  <p>في مواقع التسوق وتطبيقاته قد تُقرأ المنتجات بعناصر متفرقة أو بلا أسماء، فيصعب على مستخدم قارئ الشاشة معرفة السعر واللون والمقاس والتوفر.</p>
+
+  <h2>ما الذي يقدمه التطبيق</h2>
+  <ul>
+    <li>قراءة موحدة لكل منتج بترتيب ثابت: الاسم، السعر، التوفر، الخيارات.</li>
+    <li>بحث بالكتابة أو بالصوت بالعربية، مع فئات سريعة.</li>
+    <li>اختيار اللون والمقاس مع إعلان السعر والتوفر عند كل تغيير.</li>
+    <li>مقارنة عروض المنتج الواحد بين عدة متاجر.</li>
+    <li>وضع موجز ووضع كامل للتحكم بكمية الكلام.</li>
+    <li>تنبيهات صريحة: بائع خارجي، خيار غير متوفر، سياسة إرجاع غير مذكورة.</li>
+    <li>الشراء يتم في موقع المتجر نفسه، ولا نجمع بيانات البطاقات.</li>
+  </ul>
+
+  <h2>كيف يعمل</h2>
+  <ol>
+    <li>ابحث عن منتج بالكتابة أو بالصوت.</li>
+    <li>اختر المنتج واللون والمقاس، وقارن العروض.</li>
+    <li>انتقل إلى المتجر لإتمام الشراء.</li>
+  </ol>
+
+  <h2>حالة المشروع</h2>
+  <p>النموذج الأولي يعمل على أندرويد 8 فأحدث. يعرض منتجات حقيقية من متاجر عبر كتالوج Shopify مع الشحن إلى مصر، وفيه وضع تجريبي ببيانات افتراضية للعرض.</p>
+
+  <h2>للمتاجر والشركاء</h2>
+  <p>نرحب بالتعاون مع المتاجر ومنصات البيع التي تريد أن يصل منتجها إلى المكفوفين وضعاف البصر. نعرض جهة البيع بصراحة، ولا نغيّر الأسعار، ولا نتعامل مع الدفع. راسلنا وسنرسل لكم فيديو للنموذج الأولي.</p>
+  <p>البريد: <a class="mail" href="mailto:a.i.for.blind@gmail.com">a.i.for.blind@gmail.com</a></p>
+
+  <h2>من يقف وراء المشروع</h2>
+  <p>يطوّره إسلام الطيب من مصر.</p>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>تسوق بصوتك، 2026. <a href="privacy.html">سياسة الخصوصية</a></p>
+  </div>
+</footer>
+</body>
+</html>
